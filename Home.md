@@ -1,3 +1,4 @@
 Welcome to the raichu wiki!
 
 ![](https://pp.vk.me/c622017/v622017355/43652/X_lG0D0oUXM.jpg)
+![](https://github.com/E7su/raichu/blob/master/Screenshot_2017-12-18_21-49-45.png?raw=true)
